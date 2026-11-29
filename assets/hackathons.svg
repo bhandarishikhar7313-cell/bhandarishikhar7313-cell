@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470">
+<style>
+.card { opacity:0; animation:rise .8s cubic-bezier(.2,.7,.2,1) forwards; }
+@keyframes rise { from { opacity:0; transform:translateY(24px); } to { opacity:1; transform:translateY(0); } }
+.spin { animation:spin linear infinite; transform-origin:0 0; }
+@keyframes spin { to { transform:rotate(360deg); } }
+.shine { animation:shine 3.5s ease-in-out infinite; }
+@keyframes shine { 0% { transform:translateX(0) skewX(-20deg); } 35%,100% { transform:translateX(150px) skewX(-20deg); } }
+.head { opacity:0; animation:fade .8s ease-out .05s forwards; }
+@keyframes fade { to { opacity:1; } }
+</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#131c3a"/></linearGradient>
+  <clipPath id="mc"><circle r="40"/></clipPath>
+  <radialGradient id="m1" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fde68a"/><stop offset="1" stop-color="#f59e0b"/></radialGradient><radialGradient id="m2" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#f1f5f9"/><stop offset="1" stop-color="#94a3b8"/></radialGradient><radialGradient id="m3" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fdba74"/><stop offset="1" stop-color="#c2410c"/></radialGradient>
+</defs>
+<rect width="1200" height="470" rx="18" fill="url(#bg)"/>
+<g class="head">
+  <text x="60" y="58" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="15" fill="#5eead4">~/shikhar $ ls hackathons/ --sort=level</text>
+  <text x="60" y="92" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="800" fill="#e6edf3">Hackathon Hall of Fame</text>
+  <text x="1047.0" y="62" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" fill="#5eead4">1</text><text x="1047.0" y="84" text-anchor="middle" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8b949e">international podium</text><text x="883.8" y="62" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" fill="#5eead4">1,000+</text><text x="883.8" y="84" text-anchor="middle" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8b949e">teams competed</text><text x="739.6" y="62" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" fill="#5eead4">4</text><text x="739.6" y="84" text-anchor="middle" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8b949e">podium finishes</text>
+</g>
+
+  <g class="card" style="animation-delay:0.25s">
+    <rect x="30.0" y="120" width="270" height="320" rx="16" fill="#111833" stroke="#263154"/>
+    <rect x="30.0" y="120" width="270" height="4" rx="2" fill="#a78bfa"/>
+    <rect x="96.4" y="142" width="137.2" height="26" rx="13" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".6"/>
+    <text x="165.0" y="160" text-anchor="middle" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#a78bfa" letter-spacing="1.5">INTERNATIONAL</text>
+    <g transform="translate(165.0,235)">
+      <circle r="52" fill="none" stroke="#94a3b8" stroke-opacity=".5" stroke-width="2" stroke-dasharray="4 7" class="spin" style="animation-duration:14s"/>
+      <circle r="40" fill="url(#m2)" stroke="#94a3b8" stroke-width="3"/>
+      <circle r="31" fill="none" stroke="#f1f5f9" stroke-opacity=".7" stroke-width="1.5"/>
+      <g clip-path="url(#mc)"><rect x="-70" y="-45" width="22" height="90" fill="#fff" opacity=".45" transform="skewX(-20)" class="shine" style="animation-delay:1.6s"/></g>
+      <text y="9" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="900" fill="#1f2937">2ND</text>
+    </g>
+    <text x="165.0" y="330" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800" fill="#e6edf3">Hack India 2025</text>
+    <text x="165.0" y="354" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#8b949e">International finals</text>
+    <line x1="60.0" y1="374" x2="270.0" y2="374" stroke="#263154"/>
+    <text x="165.0" y="400" text-anchor="middle" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#e6edf3">Out of 1,000+ teams</text>
+    <text x="165.0" y="422" text-anchor="middle" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b949e">Led the AI/ML architecture</text>
+  </g>
+  <g class="card" style="animation-delay:0.43s">
+    <rect x="320.0" y="120" width="270" height="320" rx="16" fill="#111833" stroke="#263154"/>
+    <rect x="320.0" y="120" width="270" height="4" rx="2" fill="#5eead4"/>
+    <rect x="382.2" y="142" width="145.6" height="26" rx="13" fill="#5eead4" fill-opacity=".14" stroke="#5eead4" stroke-opacity=".6"/>
+    <text x="455.0" y="160" text-anchor="middle" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#5eead4" letter-spacing="1.5">NATIONAL-LEVEL</text>
+    <g transform="translate(455.0,235)">
+      <circle r="52" fill="none" stroke="#c2410c" stroke-opacity=".5" stroke-width="2" stroke-dasharray="4 7" class="spin" style="animation-duration:16s"/>
+      <circle r="40" fill="url(#m3)" stroke="#c2410c" stroke-width="3"/>
+      <circle r="31" fill="none" stroke="#fdba74" stroke-opacity=".7" stroke-width="1.5"/>
+      <g clip-path="url(#mc)"><rect x="-70" y="-45" width="22" height="90" fill="#fff" opacity=".45" transform="skewX(-20)" class="shine" style="animation-delay:2.1s"/></g>
+      <text y="9" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="900" fill="#1f2937">3RD</text>
+    </g>
+    <text x="455.0" y="330" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800" fill="#e6edf3">Hack India 2025</text>
+    <text x="455.0" y="354" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#8b949e">State round</text>
+    <line x1="350.0" y1="374" x2="560.0" y2="374" stroke="#263154"/>
+    <text x="455.0" y="400" text-anchor="middle" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#e6edf3">National-level hackathon</text>
+    <text x="455.0" y="422" text-anchor="middle" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b949e">Qualified for intl. finals</text>
+  </g>
+  <g class="card" style="animation-delay:0.61s">
+    <rect x="610.0" y="120" width="270" height="320" rx="16" fill="#111833" stroke="#263154"/>
+    <rect x="610.0" y="120" width="270" height="4" rx="2" fill="#60a5fa"/>
+    <rect x="676.4" y="142" width="137.2" height="26" rx="13" fill="#60a5fa" fill-opacity=".14" stroke="#60a5fa" stroke-opacity=".6"/>
+    <text x="745.0" y="160" text-anchor="middle" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#60a5fa" letter-spacing="1.5">INTER-COLLEGE</text>
+    <g transform="translate(745.0,235)">
+      <circle r="52" fill="none" stroke="#94a3b8" stroke-opacity=".5" stroke-width="2" stroke-dasharray="4 7" class="spin" style="animation-duration:18s"/>
+      <circle r="40" fill="url(#m2)" stroke="#94a3b8" stroke-width="3"/>
+      <circle r="31" fill="none" stroke="#f1f5f9" stroke-opacity=".7" stroke-width="1.5"/>
+      <g clip-path="url(#mc)"><rect x="-70" y="-45" width="22" height="90" fill="#fff" opacity=".45" transform="skewX(-20)" class="shine" style="animation-delay:2.6s"/></g>
+      <text y="9" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="900" fill="#1f2937">2ND</text>
+    </g>
+    <text x="745.0" y="330" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800" fill="#e6edf3">Drone-O-War</text>
+    <text x="745.0" y="354" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#8b949e">JIIT Noida · May 2026</text>
+    <line x1="640.0" y1="374" x2="850.0" y2="374" stroke="#263154"/>
+    <text x="745.0" y="400" text-anchor="middle" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#e6edf3">Hardware challenge</text>
+    <text x="745.0" y="422" text-anchor="middle" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b949e">Built & flew a drone</text>
+  </g>
+  <g class="card" style="animation-delay:0.79s">
+    <rect x="900.0" y="120" width="270" height="320" rx="16" fill="#111833" stroke="#263154"/>
+    <rect x="900.0" y="120" width="270" height="4" rx="2" fill="#fbbf24"/>
+    <rect x="979.0" y="142" width="112.0" height="26" rx="13" fill="#fbbf24" fill-opacity=".14" stroke="#fbbf24" stroke-opacity=".6"/>
+    <text x="1035.0" y="160" text-anchor="middle" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#fbbf24" letter-spacing="1.5">UNIVERSITY</text>
+    <g transform="translate(1035.0,235)">
+      <circle r="52" fill="none" stroke="#f59e0b" stroke-opacity=".5" stroke-width="2" stroke-dasharray="4 7" class="spin" style="animation-duration:20s"/>
+      <circle r="40" fill="url(#m1)" stroke="#f59e0b" stroke-width="3"/>
+      <circle r="31" fill="none" stroke="#fde68a" stroke-opacity=".7" stroke-width="1.5"/>
+      <g clip-path="url(#mc)"><rect x="-70" y="-45" width="22" height="90" fill="#fff" opacity=".45" transform="skewX(-20)" class="shine" style="animation-delay:3.1s"/></g>
+      <text y="9" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="900" fill="#1f2937">1ST</text>
+    </g>
+    <text x="1035.0" y="330" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800" fill="#e6edf3">INFUTURUM 4.0</text>
+    <text x="1035.0" y="354" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#8b949e">ACM Bennett · Apr 2026</text>
+    <line x1="930.0" y1="374" x2="1140.0" y2="374" stroke="#263154"/>
+    <text x="1035.0" y="400" text-anchor="middle" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#e6edf3">AI-driven solution</text>
+    <text x="1035.0" y="422" text-anchor="middle" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b949e">Ranked 1st of all teams</text>
+  </g>
+</svg>

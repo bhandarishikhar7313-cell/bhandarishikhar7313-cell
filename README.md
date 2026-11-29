@@ -14,6 +14,22 @@
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
+## Hackathon wins
+
+<p align="center">
+  <img src="assets/hackathons.svg" width="100%" alt="Hackathon Hall of Fame: 2nd place international and 3rd place national-level at Hack India 2025 (1,000+ teams), 2nd place at Drone-O-War JIIT Noida, 1st place at INFUTURUM 4.0 ACM Bennett University"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/International-2nd%20%C2%B7%20Hack%20India%202025-a78bfa?style=for-the-badge&labelColor=0b1020" alt="International 2nd place"/>
+  <img src="https://img.shields.io/badge/National--level-3rd%20%C2%B7%20Hack%20India%202025-5eead4?style=for-the-badge&labelColor=0b1020" alt="National-level 3rd place"/>
+  <br/>
+  <img src="https://img.shields.io/badge/Inter--college-2nd%20%C2%B7%20Drone--O--War-60a5fa?style=for-the-badge&labelColor=0b1020" alt="Inter-college 2nd place"/>
+  <img src="https://img.shields.io/badge/University-1st%20%C2%B7%20INFUTURUM%204.0-fbbf24?style=for-the-badge&labelColor=0b1020" alt="University 1st place"/>
+</p>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
 ## Featured projects
 
 <table>
@@ -101,16 +117,6 @@ Trending news to short-form video: Gemini scripts, **SDXL Turbo** scenes and Edg
 |---|---|---|
 | 📄 | **Conversational Interface for Textual and Visual Data Interpretation using Customized CNN**: multimodal chatbot, ≈85% object identification accuracy | IEEE International Conference, 2025 |
 | 📄 | **Multi-Model Pipeline for Trait-Based Reasoning and Synthetic Memory in Neuro-Symbolic Mind Cloning Systems**: 92.1% behavioral consistency | ICAiN Dubai, 2025 |
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-## Achievements
-
-| | Event | Result |
-|---|---|---|
-| 🥇 | **INFUTURUM 4.0**, ACM Bennett University (Apr 2026) | 1st place |
-| 🥈 | **Hack India 2025** | 2nd place international, 3rd place state, 1,000+ teams |
-| 🥈 | **Drone-O-War**, JIIT Noida (May 2026) | 2nd place, built and programmed a drone |
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
