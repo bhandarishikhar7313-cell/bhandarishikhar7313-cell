@@ -117,7 +117,7 @@ Trending news to short-form video: Gemini scripts, **SDXL Turbo** scenes and Edg
 ## GitHub activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=bhandarishikhar7313-cell&show_icons=true&bg_color=0b1020&title_color=5eead4&icon_color=a78bfa&text_color=e6edf3&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=bhandarishikhar7313-cell&show_icons=true&bg_color=0b1020&title_color=5eead4&icon_color=a78bfa&text_color=e6edf3&hide_border=true&hide_rank=true&count_private=true&include_all_commits=true" alt="GitHub stats"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhandarishikhar7313-cell&layout=compact&bg_color=0b1020&title_color=5eead4&icon_color=a78bfa&text_color=e6edf3&hide_border=true&langs_count=6" alt="Top languages"/>
 </p>
 
