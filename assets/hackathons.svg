@@ -73,7 +73,7 @@
     <text x="745.0" y="354" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#8b949e">JIIT Noida · May 2026</text>
     <line x1="640.0" y1="374" x2="850.0" y2="374" stroke="#263154"/>
     <text x="745.0" y="400" text-anchor="middle" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#e6edf3">Hardware challenge</text>
-    <text x="745.0" y="422" text-anchor="middle" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b949e">Built & flew a drone</text>
+    <text x="745.0" y="422" text-anchor="middle" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b949e">Built &amp; programmed a drone</text>
   </g>
   <g class="card" style="animation-delay:0.79s">
     <rect x="900.0" y="120" width="270" height="320" rx="16" fill="#111833" stroke="#263154"/>
