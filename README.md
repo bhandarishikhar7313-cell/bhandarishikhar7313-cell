@@ -126,7 +126,7 @@ Trending news to short-form video: Gemini scripts, **SDXL Turbo** scenes and Edg
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bhandarishikhar7313-cell&bg_color=0b1020&color=e6edf3&line=5eead4&point=a78bfa&area_color=5eead4&title_color=5eead4&hide_border=true&area=true" alt="Activity graph"/>
+  <img width="100%" src="https://raw.githubusercontent.com/bhandarishikhar7313-cell/bhandarishikhar7313-cell/output/activity-graph.svg" alt="Activity graph"/>
 </p>
 
 <picture>
