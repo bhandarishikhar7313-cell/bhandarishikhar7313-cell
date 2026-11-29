@@ -17,7 +17,7 @@
 ## Hackathon wins
 
 <p align="center">
-  <img src="assets/hackathons.svg" width="100%" alt="Hackathon Hall of Fame: 2nd place international and 3rd place national-level at Hack India 2025 (1,000+ teams), 2nd place at Drone-O-War JIIT Noida, 1st place at INFUTURUM 4.0 ACM Bennett University"/>
+  <img src="assets/hall-of-fame.svg" width="100%" alt="Hackathon Hall of Fame: 2nd place international and 3rd place national-level at Hack India 2025 (1,000+ teams), 2nd place at Drone-O-War JIIT Noida, 1st place at INFUTURUM 4.0 ACM Bennett University"/>
 </p>
 
 <p align="center">
