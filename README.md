@@ -1,37 +1,81 @@
-<h1 align="center">Hi, I'm Shikhar Bhandari</h1>
-
 <p align="center">
-  <b>AI/ML Engineer in the making</b> · B.Tech CSE @ Bennett University (2024–2028)<br/>
-  I build deep learning, NLP and LLM systems, and the data pipelines behind them.
+  <img src="assets/hero.svg" width="100%" alt="Shikhar Bhandari: AI/ML Engineer, Data Engineer, Researcher"/>
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/shikhar-bhandari"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:bhandari.shikhar7313@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://linkedin.com/in/shikhar-bhandari"><img src="https://img.shields.io/badge/LinkedIn-0b1020?style=for-the-badge&logo=linkedin&logoColor=5eead4" alt="LinkedIn"/></a>
+  <a href="mailto:bhandari.shikhar7313@gmail.com"><img src="https://img.shields.io/badge/Email-0b1020?style=for-the-badge&logo=gmail&logoColor=a78bfa" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=bhandarishikhar7313-cell&style=for-the-badge&color=0b1020&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
----
+<p align="center">
+  <img src="assets/terminal.svg" width="85%" alt="whoami: Shikhar Bhandari, B.Tech CSE at Bennett University. Focus: deep learning, NLP, RAG, LLM evaluation, data platforms. Open to AI/ML and data engineering internships."/>
+</p>
 
-### About me
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-- Working on **AI/ML engineering and data engineering**: transformers for code, LLM evaluation, RAG, and analytics platforms.
-- **2 publications** at international conferences (IEEE 2025, ICAiN Dubai 2025) on multimodal chatbots and neuro-symbolic reasoning.
-- **4 hackathon podium finishes** against national and international teams.
-- Open to **AI/ML and data engineering internships**.
+## Featured projects
 
-### Featured projects
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**LLM-Code-Review**](https://github.com/bhandarishikhar7313-cell/LLM-Code-Review) | Software defect detection with GraphCodeBERT plus AST, DFG and CFG structure. Focal loss and threshold tuning on CodeXGLUE (F1 ≈ 0.66, recall ≈ 0.76). | PyTorch, Transformers, Tree-Sitter |
-| [**Airline Retention Intelligence**](https://github.com/bhandarishikhar7313-cell/Summer-Analytics-Project-2026-CA-IIT-GUWAHATI) | Churn prediction and loyalty analytics (IIT Guwahati Summer Analytics '26). Found 165 high-risk customers and $776K revenue at risk. | XGBoost, LSTM, Streamlit, Power BI |
-| [**LLM-Judge**](https://github.com/bhandarishikhar7313-cell/LLM-Judge) | LLM-as-judge evaluation pipeline: rubric scoring, pairwise A/B, bias detection and judge validation. | Python, Gemini |
-| [**Cost-Efficient-RAG-system**](https://github.com/bhandarishikhar7313-cell/Cost-Efficient-RAG-system) | RAG over PDF/DOCX/MD with idempotent ingestion, cited answers and a retrieval evaluation suite. | ChromaDB, FastAPI, Sentence Transformers |
-| [**High-Level-to-Low-Level-Architecture**](https://github.com/bhandarishikhar7313-cell/High-Level-to-Low-Level-Architecture) | Turns business requirements into modules, DB schemas, API specs, SQL and Mermaid diagrams. | Claude API, Node.js |
-| [**AI-video-generator**](https://github.com/bhandarishikhar7313-cell/AI-video-generator) | Trending news to short-form video: Gemini scripts, SDXL Turbo scenes, Edge TTS narration. | Flask, SDXL, MoviePy |
+### [LLM-Code-Review](https://github.com/bhandarishikhar7313-cell/LLM-Code-Review)
+Defect detection with **GraphCodeBERT + AST, DFG and CFG** structure. Focal loss and threshold tuning on CodeXGLUE (**F1 ≈ 0.66**, recall ≈ 0.76).
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![HF](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![Tree-Sitter](https://img.shields.io/badge/Tree--Sitter-555?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### [Airline Retention Intelligence](https://github.com/bhandarishikhar7313-cell/Summer-Analytics-Project-2026-CA-IIT-GUWAHATI)
+Churn prediction and loyalty analytics for IIT Guwahati Summer Analytics '26. Flagged **165 high-risk customers** and **$776K revenue at risk**.
+
+![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=flat-square) ![LSTM](https://img.shields.io/badge/LSTM-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [LLM-Judge](https://github.com/bhandarishikhar7313-cell/LLM-Judge)
+LLM-as-judge evaluation pipeline: rubric scoring, pairwise A/B, **bias detection** and judge validation.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### [Cost-Efficient-RAG-system](https://github.com/bhandarishikhar7313-cell/Cost-Efficient-RAG-system)
+RAG over PDF, DOCX and Markdown with idempotent ingestion, **cited answers** and a retrieval evaluation suite.
+
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [High-Level-to-Low-Level-Architecture](https://github.com/bhandarishikhar7313-cell/High-Level-to-Low-Level-Architecture)
+Turns business requirements into modules, DB schemas, API specs, SQL and Mermaid diagrams.
+
+![Claude](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### [AI-video-generator](https://github.com/bhandarishikhar7313-cell/AI-video-generator)
+Trending news to short-form video: Gemini scripts, **SDXL Turbo** scenes and Edge TTS narration.
+
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Stable Diffusion](https://img.shields.io/badge/SDXL%20Turbo-A855F7?style=flat-square)
+
+</td>
+</tr>
+</table>
 
 <details>
 <summary><b>More projects</b></summary>
+<br/>
 
 - [**SEO-Blog-Post-Creation-Tool**](https://github.com/bhandarishikhar7313-cell/SEO-Blog-Post-Creation-Tool): scrapes best sellers, picks keywords from Google Trends, writes and publishes SEO posts to Blogger.
 - [**binance-futures-trading-bot**](https://github.com/bhandarishikhar7313-cell/binance-futures-trading-bot): layered CLI bot for market, limit and stop-limit orders on Binance Futures testnet.
@@ -39,28 +83,57 @@
 
 </details>
 
-### Tech stack
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-**Languages**<br/>
-<img src="https://skillicons.dev/icons?i=python,cpp,java,js,html,css&theme=light" alt="Languages"/>
+## Tech stack
 
-**AI / ML**<br/>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=light" alt="AI/ML"/>
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-<img src="https://img.shields.io/badge/XGBoost-337AB7?style=flat-square" alt="XGBoost"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,html,css,pytorch,tensorflow,sklearn,opencv&perline=10" alt="Languages and ML"/>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,flask,fastapi,mongodb,mysql,firebase,aws,linux,git&perline=10" alt="Web, data and tools"/>
+</p>
 
-**Web, data and tools**<br/>
-<img src="https://skillicons.dev/icons?i=react,nodejs,flask,fastapi,mongodb,mysql,firebase,aws,linux,git&theme=light" alt="Tools"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-### Publications
+## Publications
 
-- **Conversational Interface for Textual and Visual Data Interpretation using Customized CNN**, *IEEE International Conference, 2025*: a multimodal chatbot that combines CNN vision with NLP (≈85% object identification accuracy).
-- **Multi-Model Pipeline for Trait-Based Reasoning and Synthetic Memory in Neuro-Symbolic Mind Cloning Systems**, *ICAiN Dubai, 2025*: a neuro-symbolic architecture reaching 92.1% behavioral consistency.
+| | Paper | Venue |
+|---|---|---|
+| 📄 | **Conversational Interface for Textual and Visual Data Interpretation using Customized CNN**: multimodal chatbot, ≈85% object identification accuracy | IEEE International Conference, 2025 |
+| 📄 | **Multi-Model Pipeline for Trait-Based Reasoning and Synthetic Memory in Neuro-Symbolic Mind Cloning Systems**: 92.1% behavioral consistency | ICAiN Dubai, 2025 |
 
-### Achievements
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-- 🥇 **INFUTURUM 4.0**, ACM Bennett University (Apr 2026): 1st place
-- 🥈 **Hack India 2025**: 2nd place international, 3rd place state, among 1,000+ teams
-- 🥈 **Drone-O-War**, JIIT Noida (May 2026): 2nd place, built and programmed a drone
+## Achievements
+
+| | Event | Result |
+|---|---|---|
+| 🥇 | **INFUTURUM 4.0**, ACM Bennett University (Apr 2026) | 1st place |
+| 🥈 | **Hack India 2025** | 2nd place international, 3rd place state, 1,000+ teams |
+| 🥈 | **Drone-O-War**, JIIT Noida (May 2026) | 2nd place, built and programmed a drone |
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+## GitHub activity
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=bhandarishikhar7313-cell&show_icons=true&bg_color=0b1020&title_color=5eead4&icon_color=a78bfa&text_color=e6edf3&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhandarishikhar7313-cell&layout=compact&bg_color=0b1020&title_color=5eead4&icon_color=a78bfa&text_color=e6edf3&hide_border=true&langs_count=6" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=bhandarishikhar7313-cell&background=0b1020&ring=5eead4&fire=a78bfa&currStreakLabel=5eead4&sideLabels=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b949e&stroke=263154&hide_border=true" alt="Contribution streak"/>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bhandarishikhar7313-cell&bg_color=0b1020&color=e6edf3&line=5eead4&point=a78bfa&area_color=5eead4&title_color=5eead4&hide_border=true&area=true" alt="Activity graph"/>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bhandarishikhar7313-cell/bhandarishikhar7313-cell/output/github-snake-dark.svg"/>
+  <img width="100%" src="https://raw.githubusercontent.com/bhandarishikhar7313-cell/bhandarishikhar7313-cell/output/github-snake.svg" alt="Contribution snake animation"/>
+</picture>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+<p align="center"><sub>Built with curiosity, coffee and a lot of training runs.</sub></p>
